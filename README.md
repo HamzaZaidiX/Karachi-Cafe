@@ -1,73 +1,22 @@
-# Welcome to your Lovable project
+# Karachi Cafe
 
 ## Project info
+The **Karachi Cafe** website build with love for Desi street foods founded in Karachi Streets also includes **International & Desi cuisuines** in Desi inspired Cafe build using **React JS and Tailwind CSS**.
 
-**URL**: https://lovable.dev/projects/bcc38afc-1e79-4c9f-9e75-4170cd897c8e
+## Screenshots:
+![cafe ss](https://github.com/user-attachments/assets/c19ee9b9-bc1d-46cb-b234-09e2bb0c8f09)
 
-## How can I edit this code?
-
-There are several ways of editing your application.
-
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/bcc38afc-1e79-4c9f-9e75-4170cd897c8e) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
+## Tech Stack Used:
 - Vite
-- TypeScript
-- React
-- shadcn-ui
+- React JS
 - Tailwind CSS
+- API's
 
-## How can I deploy this project?
+### Git Clone `https://github.com/HamzaZaidiX/Karachi-Cafe/`
 
-Simply open [Lovable](https://lovable.dev/projects/bcc38afc-1e79-4c9f-9e75-4170cd897c8e) and click on Share -> Publish.
+## Licence:
+`MIT LICENCE` Read Licence document for more details =>
 
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+## Bye! 👋
+HOPE U LIKE THIS PROJECT PLEASE! IF YOU ARE USING THIS CODE PLEASE GIVE [**HAMZA ZAIDI**](https://hamza-zaidi-portfolio-jade.vercel.app/) SOME CREDITS BY LIKE & GIVE A HEART!!! 😃👍💛
+  
